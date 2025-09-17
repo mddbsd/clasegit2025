@@ -5,21 +5,48 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Practica git</title>
     <style>
+        footer{
+            background-color: fuchsia;
+            text-align: center;
+        }
+
         body{
             background-color: cadetblue;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             color: white;
         }
+
+        header{
+            background-color: fuchsia;
+            text-align: center;
+            padding: 5px;
+        }
+
+        #contenido{
+            background-color: bisque;
+            color: black;
+        }
     </style>
 </head>
 <body>
-    <h1>Práctica de git</h1>
-    <p>Configuración inicial de git</p>
-    <ol>
-        <li>git config --global user.name "nombre"</li>
-        <li>git config --global user.email correo@electronico</li>
-        <li>git config --global core.editor code</li>
-        <li>git config --global core.autocrlf [en linux: input, en windows true]</li>
-    </ol>
+    <header>
+        <h1>Introducción a GIT</h1>
+        <p>Prieros pasos en el manejo de git</p>
+    </header>
+
+    <div id="contenido">
+        <h1>Práctica de git</h1>
+        <p>Configuración inicial de git</p>
+        <ol>
+            <li>git config --global user.name "nombre"</li>
+            <li>git config --global user.email correo@electronico</li>
+            <li>git config --global core.editor code</li>
+            <li>git config --global core.autocrlf [en linux: input, en windows true]</li>
+        </ol>
+    </div>
+
+    <footer>
+       <b>Posadas 601 | Lomas del Mirador</b>
+    </footer>
 </body>
 </html>
